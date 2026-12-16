@@ -18,7 +18,7 @@ const SHOTS=[
  {id:'s03_filter',clip:'.tab-wrap',m:[['nth:.tab-btn|0','전체 보기 10'],['nth:.tab-btn|1','단독 설비 4'],['nth:.tab-btn|2','겸용 설비 3'],['nth:.tab-btn|3','기타 설비 3'],['.tab-man','📘 매뉴얼 — 이 문서(새 창)']]},
  {id:'s04_single',clip:'#group-single',m:[['card:옥내소화전','옥내소화전 — NFTC 102'],['card:옥외소화전','옥외소화전 — NFTC 109'],['card:Fire Sprinkler','스프링클러 — NFTC 103'],['card:간이스프링클러','간이스프링클러 — NFTC 103A'],['nth:#group-single .card-man|0','📘 매뉴얼(계산서별)']]},
  {id:'s05_combo',clip:'#group-combo',m:[['card:Indoor + Sprinkler','옥내 + 스프 — 102 · 103'],['card:Simple SP','간이 + 옥내 — 103A · 102'],['card:Indoor + Outdoor','옥내 + 옥외 — 102 · 109']]},
- {id:'s06_extra',clip:'#group-extra',m:[['card:Smoke','09 제연설비 — NFTC 501(외부 도구)'],['card:Generator','10 비상발전기 — KDS / NFPC(외부 도구)'],['card:Fire Protection','11 소방시설 설치 검토 — 시행령 별표 4(외부 도구)']]},
+ {id:'s06_extra',clip:'#group-extra',m:[['card:Smoke','09 제연설비 — NFTC 501 · 501A(외부 도구)'],['card:Generator','10 비상발전기 — KDS / NFPC(외부 도구)'],['card:Fire Protection','11 소방시설 설치 검토 — 시행령 별표 4(외부 도구)']]},
  {id:'s07_compare',clip:'nth:table|0',m:[['row:간이스프링클러','간이 — 2 · 5개 · 1.0 · 5.0 m³'],['row:옥내+스프링클러','옥내 + 스프 — 합산(단서 시 최대) + 옥상 유효수량 ÷ 3'],['row:옥내+옥외','옥내 + 옥외 — 합산(단서 협의 · 도구 합산) + 옥상 옥내 ÷ 3']]},
  {id:'s08_law',clip:'.law-grid',m:[['nth:.law-card|0','NFTC 102 — 공고 제2026-34호 · NFPC 2026. 3. 1.'],['nth:.law-card|1','NFTC 109 — 공고 제2026-9호'],['nth:.law-card|2','NFTC 103 — 공고 제2026-35호'],['nth:.law-card|3','NFTC 103A — 공고 제2024-58호']]},
  {id:'s09_formula',clip:'.formula-box',m:[['nth:.formula-item|0','H-W — Q(m³/s)'],['nth:.formula-item|1','전양정 — F₀ · × 1.1'],['nth:.formula-item|2','전동기 — K · η 입력']]},
